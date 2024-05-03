@@ -45,3 +45,20 @@ Welcome to the Sherlock-Genome wiki!
 ## Data Requirements
 
 Data requirements Sherlock-Genome can be found  under the Documentation module and Data Requirement Info tab in the app. Here you will find example files and required column names for the different input files for each module. In addition, users can also refer to the [Data Requirements Excel spreadsheet](https://docs.google.com/spreadsheets/d/1XjoYzG1mQQiw0Dqm4shtXPPnJDAmLY4GPHsi1xuazKg/edit?usp=sharing) for additional detailed information regarding each file required for each module.
+
+**Note One:** To upload data from a user project, organization of the files must follow the directory tree structure provided here. However, a directory for a given module CANNOT be created if there is no data for that module- if it is created and is empty, the app will not work.
+
+**Note Two:** Three modules, Clonal Evolution, Genomic Landscape, and Mutational Signatures, all have an additional folder within them for file organization- MutationTime, genomePlot, and ClusteredMutations, respectively. 
+
+User data structure and file organization for upload:
+--MAKE TREE AN IMAGE AND PLACE HERE--
+
+## Load Data
+
+**User instructions:** Below is the Load Data page. Steps in submitting a project to be uploaded into the app’s modules include selecting a project and the modules a user wishes to load. This depends on which modules are available for the selected project. 
+
+Below is an example of loading data for a project included in the Sherlock-Genome app. If uploading a user’s project from outside of the app, it is not required to have data for every module.
+
+
+
+
