@@ -59,6 +59,20 @@ User data structure and file organization for upload:
 
 Below is an example of loading data for a project included in the Sherlock-Genome app. If uploading a user’s project from outside of the app, it is not required to have data for every module.
 
+## Study Overview
+
+After selecting a project, an overview of the study the user selected is loaded (if the user selected the study overview tab to be loaded). Below is the study overview example for the Sherlock-lung project TCGA samples:
+
+## Manifest Information
+
+**Purpose:** This module allows for users to view and inspect sample level and/or subject level data.
+
+### Sample Level/Subject Level
+
+_View Sample Level/View Subject Level_
+
+**User instructions:** Select specific columns at the sample or subject level, in addition to setting filtering criteria.
+
 
 
 
