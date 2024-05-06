@@ -54,12 +54,11 @@ User data structure and file organization for upload:
 --MAKE TREE AN IMAGE AND PLACE HERE--
 
 ## Load Data
-
 **User instructions:** Below is the Load Data page. Steps in submitting a project to be uploaded into the app’s modules include selecting a project and the modules a user wishes to load. This depends on which modules are available for the selected project. 
 
 Below is an example of loading data for a project included in the Sherlock-Genome app. If uploading a user’s project from outside of the app, it is not required to have data for every module.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_User_input.png" width="500" height="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_input.png" width="500" height="500">
 
 ## Study Overview
 
