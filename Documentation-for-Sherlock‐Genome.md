@@ -193,7 +193,8 @@ The plot output includes a heatmap of the clustering result, including the event
 
 Below is an example amplification plot output from GISTIC:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_example.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_example.png" height="500">
+
 ## SV
 
 **Purpose:**  Use the SV module to run the ReConPlot (REarrangement and COpy Number Plot) function.
