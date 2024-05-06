@@ -59,6 +59,8 @@ User data structure and file organization for upload:
 
 Below is an example of loading data for a project included in the Sherlock-Genome app. If uploading a user’s project from outside of the app, it is not required to have data for every module.
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_User_input.png" width="500" height="500">
+
 ## Study Overview
 
 After selecting a project, an overview of the study the user selected is loaded (if the user selected the study overview tab to be loaded). Below is the study overview example for the Sherlock-lung project TCGA samples:
