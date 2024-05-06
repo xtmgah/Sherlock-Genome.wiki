@@ -58,7 +58,7 @@ User data structure and file organization for upload:
 
 Below is an example of loading data for a project included in the Sherlock-Genome app. If uploading a user’s project from outside of the app, it is not required to have data for every module.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_input.png" width="600" height="300">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_input.png" width="700" height="400">
 
 ## Study Overview
 
@@ -66,7 +66,7 @@ Below is an example of loading data for a project included in the Sherlock-Genom
 
 Below is the study overview example for the Sherlock-_lung_ project TCGA samples:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Study_Overview_example.png" height="300">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Study_Overview_example.png" height="500">
 
 ## Manifest Information
 
@@ -105,7 +105,7 @@ Below is an example of a truncated sample level result from the input provided a
 
 Below is an example figure for the inputs specified:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures.png" width = "600" height= "600">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures.png" width="600" height="700">
 
 ## Mutations
 
@@ -123,14 +123,18 @@ Six plots are included in the output figure:
 * **Variant Classification Summary:** Similar to the top left plot which showed counts per variant classification, this plot displays variant classification in a boxplot format, providing additional information as to where samples fall for each variant classification category.
 * **Top 10 Mutated Genes:** Top 10 most mutated genes when considering the percentage of samples with at least one mutation in a given gene. The bars are color coded by variant classification, and a black coloration denotes that an individual had multiple mutation types for a given gene.
 
-
 Below is an example of an output figure:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_summary_example.png" width="1000" height="600">
 
 ### TMB Comparison
 **User instructions:** Create a TMB comparison plot of the project selected and the TCGA cohorts. The inputs are optional, and include a Group selection and the name of the project cohort on the resulting plot.
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_TMB_input.png">
+
 Below is an example plot output. Notice that the name of the Cohort on the plot is the default, ‘Cohort’, when a name is not provided.
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_TMB_example.png">
 ### Lollipop Plot
 **User instructions:** Generate a lollipop plot for mutations in a specific gene within the data of the project selected.  The user will follow the following steps to create their lollipop plot. See the example inputs selected below.
 
