@@ -100,5 +100,47 @@ Below is an example figure for the inputs specified above:
 
 **Purpose:** This module enables a user to generate several different figures with respect to MAF, TMB mutation data, including a mutation summary, a TMB plot, and a lollipop plot. The plots generated are similar to that of the MAF summary, TCGACompare, and lollipop plot functions used in the [maftools](https://github.com/PoisonAlien/maftools) R package.
 
+### Mutation Summary
+**User instructions:** Generate a mutation summary of an entire sample population within a project or group/s within the project.
+
+Six plots are included in the output figure:
+
+* Variant Classification: Total counts across all samples in selected group(s) for each variant classification defined in the project data.
+* Variant Type: Counts for each variant type across all samples in selected group(s) for each variant classification defined in the project data.
+* SNV Class: Total counts across all samples in selected group(s) for each of the six mutation classes.
+* Variants per Sample: Counts of all variants per individual sample in the selected group(s). These are color coded to match the variant classification categories in the top left plot.
+* Variant Classification Summary: Similar to the top left plot which showed counts per variant classification, this plot displays variant classification in a boxplot format, providing additional information as to where samples fall for each variant classification category.
+* Top 10 Mutated Genes: Top 10 most mutated genes when considering the percentage of samples with at least one mutation in a given gene. The bars are color coded by variant classification, and a black coloration denotes that an individual had multiple mutation types for a given gene.
+
+
+Below is an example of an output figure:
+
+### TMB Comparison
+**User instructions:** Create a TMB comparison plot of the project selected and the TCGA cohorts. The inputs are optional, and include a Group selection and the name of the project cohort on the resulting plot.
+
+Below is an example plot output. Notice that the name of the Cohort on the plot is the default, ‘Cohort’, when a name is not provided.
+
+### Lollipop Plot
+**User instructions:** Generate a lollipop plot for mutations in a specific gene within the data of the project selected.  The user will follow the following steps to create their lollipop plot. See the example inputs selected below.
+
+Below is an example of a lollipop plot and annotation table created for _TP53_:
+
+## SCNA
+
+**Purpose:** The SCNA module allows for viewing the SCNA data for a given project, performing cluster analysis, and viewing GISTIC amplification and deletion plot outputs.
+
+### Inspect Data
+**User instructions:** Explore the SCNA data with the options to select specific columns or use filtering criteria.
+
+### Clustering
+**User instructions:** Perform clustering analysis based on the SCNA data for the selected project. The only input required is at least two samples in which to perform clustering on.
+
+Below is an example of the table and plot output using a handful of TCGA samples.
+
+The table includes the CNV cluster assignment for each input sample. 
+
+The plot output includes a heatmap of the clustering result, including the events on each chromosome per sample, as well as the overall frequency at each genomic position across samples.
+
+**Note:** You will see a progress message as the clustering analysis is running. Sometimes the results take a few minutes to generate (depending on the number of samples input).
 
 
