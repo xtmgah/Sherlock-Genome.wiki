@@ -189,8 +189,11 @@ The plot output includes a heatmap of the clustering result, including the event
 ## GISTIC Output
 **User instructions:** Select ‘Amplification’ or ‘Deletion’ to display the corresponding GISTIC output plot. Documentation for GISTIC, which identifies regions of amplification or deletion across samples, can be found [here](https://broadinstitute.github.io/gistic2/).
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_input.png">
+
 Below is an example amplification plot output from GISTIC:
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_example.png">
 ## SV
 
 **Purpose:**  Use the SV module to run the ReConPlot (REarrangement and COpy Number Plot) function.
