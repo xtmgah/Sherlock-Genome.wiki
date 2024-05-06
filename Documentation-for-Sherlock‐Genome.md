@@ -171,12 +171,16 @@ Below is an example of a lollipop plot and annotation table created for _TP53_:
 ### Inspect Data
 **User instructions:** Explore the SCNA data with the options to select specific columns or use filtering criteria.
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_input.png" >
+
 ### Clustering
 **User instructions:** Perform clustering analysis based on the SCNA data for the selected project. The only input required is at least two samples in which to perform clustering on.
 
-Below is an example of the table and plot output using a handful of TCGA samples.
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_Clustering_Input.png" width="1000" height="400">
 
-The table includes the CNV cluster assignment for each input sample. 
+Below is an example of the table output using a handful of TCGA samples, which includes the CNV cluster assignment for each input sample.
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_clustering_table_example.png" width="1000" height="400">
 
 The plot output includes a heatmap of the clustering result, including the events on each chromosome per sample, as well as the overall frequency at each genomic position across samples.
 
