@@ -58,7 +58,7 @@ User data structure and file organization for upload:
 
 Below is an example of loading data for a project included in the Sherlock-Genome app. If uploading a user’s project from outside of the app, it is not required to have data for every module.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_input.png" width="100" height="100">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Load_Data_input.png" width="400" height="300">
 
 ## Study Overview
 
