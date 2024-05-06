@@ -2,45 +2,62 @@ Welcome to the Sherlock-Genome wiki!
 
 # Sherlock-Genome: A R Shiny App for Genomic Analysis and Visualization
 
-## App Structure and Documentation Navigation
-1. Load Data
-2. Study Overview
-3. Manifest Information
+## Table of Contents
+1. Data Requirements
+2. Load Data
+3. Study Overview
+4. Manifest Information
     - Sample Data
         - View Sample Data
         - Inspect Sample Data
     - Subject Data
         - View Subject Data
         - Inspect Subject Data
-4.  NGSpurity
+5.  NGSpurity
     - View Data QC
     - Inspect Data
     - View Figures
-5. Mutations
+6. Mutations
     - Mutation Summary
     - TMB Comparison
     - Lollipop Plot
-6. SCNA
+7. SCNA
     - Inspect Data
     - Clustering
     - GISTIC Output
-7. SV
+8. SV
     - ReConPlot
-8. Mutational Signatures
-9. Genomic Landscape
+9. Mutational Signatures
+10. Genomic Landscape
     - View genomePlot
-10. Clonal Evolution
-11. Survival Analysis
-12. Integrative Analysis
+11. Clonal Evolution
+12. Survival Analysis
+13. Integrative Analysis
     - Enrichment Analysis
     - Fisher Bar Plot
     - Association Testing
     - Oncoplot
     - Genomic Features Wordcloud
-13. Documentation
+14. Documentation
     - Data Requirement Info
     - Projet Info
     - Module Info
+
+## App Module Overview
+| Module Category  | Applicable Modules | Purpose of Module |
+| ------------- | ------------- | ------------- |
+| Sample-level data QC  | Study Overview  | Brief summary about the project selected |
+|                     | Manifest Information | View or inspect sample and subject level data |
+|                     | NGSpurity |Explore NGSpurity pipeline output to investigate purity, ploidy, and clonality of samples
+| Summaries of major genomic alterations  | Mutations  | Explore gene mutations across transcripts |
+| | SCNA | Explore SCNAs using clustering and qplots |
+| | Structural Variants | Explore structural variants in a sample at specific locations in the genome |
+| Reports of advanced genomic analyses | Mutational Signatures | Explore data related to mutational signatures|
+| | Genomic Landscape | Explore the genomic landscape of samples in a given project | 
+| | Clonal Evolution | Explore measures of mutation time in each sample | 
+| Functions related to different types of integrative analyses | Survival Analysis | Conduct a survival analysis using genomic alteration data | | | Integrative Analysis | Multiple options for analyses that take an integrative approach |
+
+
 
 ## Data Requirements
 
