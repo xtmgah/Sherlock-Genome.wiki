@@ -2,7 +2,7 @@ Welcome to the Sherlock-Genome wiki!
 
 # Sherlock-Genome: A R Shiny App for Genomic Analysis and Visualization
 
-## App Structure
+## App Structure and Documentation Navigation
 1. Load Data
 2. Study Overview
 3. Manifest Information
@@ -135,10 +135,17 @@ Below is an example of an output figure:
 Below is an example plot output. Notice that the name of the Cohort on the plot is the default, ‘Cohort’, when a name is not provided.
 
 <img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_TMB_example.png">
+
 ### Lollipop Plot
 **User instructions:** Generate a lollipop plot for mutations in a specific gene within the data of the project selected.  The user will follow the following steps to create their lollipop plot. See the example inputs selected below.
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_input.png">
+
 Below is an example of a lollipop plot and annotation table created for _TP53_:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_plot_example.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_table_example.png">
 
 ## SCNA
 
