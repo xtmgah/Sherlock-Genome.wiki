@@ -68,7 +68,8 @@ Data requirements Sherlock-Genome can be found  under the Documentation module a
 **Note Two:** Three modules, Clonal Evolution, Genomic Landscape, and Mutational Signatures, all have an additional folder within them for file organization- MutationTime, genomePlot, and ClusteredMutations, respectively. 
 
 User data structure and file organization for upload:
---MAKE TREE AN IMAGE AND PLACE HERE--
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Data_req_tree.png" height="1000" width="500">
 
 ## Load Data
 **User instructions:** Below is the Load Data page. Steps in submitting a project to be uploaded into the app’s modules include selecting a project and the modules a user wishes to load. This depends on which modules are available for the selected project. 
