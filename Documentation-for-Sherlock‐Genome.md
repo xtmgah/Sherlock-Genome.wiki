@@ -83,7 +83,7 @@ Below is an example of loading data for a project included in the Sherlock-Genom
 
 Below is the study overview example for the Sherlock-_lung_ project TCGA samples:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Study_Overview_example.png" height="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Study_Overview_new.png">
 
 ## Manifest Information
 
@@ -93,17 +93,17 @@ Below is the study overview example for the Sherlock-_lung_ project TCGA samples
 
 **User instructions:** Select specific columns at the sample or subject level, in addition to setting filtering criteria.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_Info_Overall_example.png" height="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_View_Sample.png">
 
 ### Inspect Sample Level/Inspect Subject Level
 
 **User instructions:**  Inspect the sample level and/or subject level data using the functions included in the [`inspectdf`](https://alastairrushworth.github.io/inspectdf/) R package. First, select a single column name, or All columns, to inspect. Then, select the type of inspection to run.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_Info_Inspect_input.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_inspect_input.png">
 
 Below is an example of a truncated sample level result from the input provided above for the Sherlock-_lung_ project TCGA samples:
 
-<img src = "https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_Info_Inspect_example.png" height ="400">
+<img src = "https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_inspect_output.png">
 
 ## NGSpurity
 
@@ -122,7 +122,9 @@ Below is an example of a truncated sample level result from the input provided a
 
 Below is an example figure for the inputs specified:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures.png" width="600" height="700">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures_output.png">
 
 ## Mutations
 
@@ -130,6 +132,8 @@ Below is an example figure for the inputs specified:
 
 ### Mutation Summary
 **User instructions:** Generate a mutation summary of an entire sample population within a project or group/s within the project.
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Mut_Summary_input.png">
 
 Six plots are included in the output figure:
 
@@ -142,7 +146,7 @@ Six plots are included in the output figure:
 
 Below is an example of an output figure:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_summary_example.png" width="1000" height="600">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Mut_Summary_output.png">
 
 ### TMB Comparison
 **User instructions:** Create a TMB comparison plot of the project selected and the TCGA cohorts. The inputs are optional, and include a Group selection and the name of the project cohort on the resulting plot.
@@ -151,7 +155,7 @@ Below is an example of an output figure:
 
 Below is an example plot output. Notice that the name of the Cohort on the plot is the default, ‘Cohort’, when a name is not provided.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_TMB_example.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_TMB.png">
 
 ### Lollipop Plot
 **User instructions:** Generate a lollipop plot for mutations in a specific gene within the data of the project selected.  The user will follow the following steps to create their lollipop plot. See the example inputs selected below.
@@ -160,9 +164,9 @@ Below is an example plot output. Notice that the name of the Cohort on the plot 
 
 Below is an example of a lollipop plot and annotation table created for _TP53_:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_plot_example.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_plot_output.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_table_example.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutations_Lollipop_table_output.png">
 
 ## SCNA
 
@@ -171,16 +175,16 @@ Below is an example of a lollipop plot and annotation table created for _TP53_:
 ### Inspect Data
 **User instructions:** Explore the SCNA data with the options to select specific columns or use filtering criteria.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_input.png" >
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_ViewQC.png" >
 
 ### Clustering
 **User instructions:** Perform clustering analysis based on the SCNA data for the selected project. The only input required is at least two samples in which to perform clustering on.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_Clustering_Input.png" width="1000" height="400">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_Clustering_Input.png">
 
 Below is an example of the table output using a handful of TCGA samples, which includes the CNV cluster assignment for each input sample.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_clustering_table_example.png" width="1000" height="400">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_Clustering_table_output.png">
 
 The plot output includes a heatmap of the clustering result, including the events on each chromosome per sample, as well as the overall frequency at each genomic position across samples.
 
@@ -189,11 +193,11 @@ The plot output includes a heatmap of the clustering result, including the event
 ### GISTIC Output
 **User instructions:** Select ‘Amplification’ or ‘Deletion’ to display the corresponding GISTIC output plot. Documentation for GISTIC, which identifies regions of amplification or deletion across samples, can be found [here](https://broadinstitute.github.io/gistic2/).
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_input.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_output.png">
 
 Below is an example amplification plot output from GISTIC:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_example.png" height="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_output2.png">
 
 ## SV
 
@@ -204,9 +208,9 @@ Below is an example amplification plot output from GISTIC:
 
 Below is an example plot generated using the following inputs:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_input.png" height="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_input.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_example.png" height="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_plot_output.png">
 
 ## Mutational Signatures
 
@@ -216,9 +220,9 @@ Below is an example plot generated using the following inputs:
 
 Below is an example input and figure:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutational_Signatures_input.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mut_Sigs_input.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mutational_Signatures_example.png" width="1000">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mut_Sigs_output.png">
 
 ## Genomic Landscape
 
@@ -231,7 +235,7 @@ An example output figure is shown below.
 
 Additional information about the Signature Tools Lib package and its functions can be found on the [Signature Tools Lib GitHub page](https://github.com/Nik-Zainal-Group/signature.tools.lib). The paper, [A practical framework and online tool for mutational signature analyses show intertissue variation and driver dependencies](https://www.nature.com/articles/s43018-020-0027-5), also contains a lot of useful information regarding use of the package.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Genomic_Landscape_example.png" height="600">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Genomic_Landscape_output.png">
 
 ## Clonal Evolution
 
@@ -240,6 +244,10 @@ Additional information about the Signature Tools Lib package and its functions c
 **User instructions:** Select a tumor barcode (i.e. sample) to display a figure that highlights different aspects of clonal evolution- mutation time, copy number, and VAF. 
 
 Below is an example input and corresponding figure:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Clonal_evolution_input.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Clonal_Evolution_output.png">
 
 ## Survival Analysis
 
@@ -257,6 +265,10 @@ _Reference Group_
 Used in the analysis as a control for the survival comparison. For example, a 'No' reference means that patients whose mutation status was 'No' will be used as the reference. A 'Yes' reference means that patients whose mutation status was 'Yes' will be used as a reference.
 
 Below is an example survival analysis input, table and plot output for the genomic alteration, Gender|Overall Feature, using Female as the reference level.
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Survival_input.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Survival_output.png">
 
 ## Integrative Analysis
 
@@ -303,13 +315,23 @@ The test can be a fisher test or a glm (generalized linear model).
 _FDR cutoff_
 The cutoff value for the False Discovery Rate (FDR). The default value is 0.1. This cutoff applies only to the volcano plot output.
 
+Below are example inputs:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_input.png">
+
 Below are example outputs:
 
 Results table:
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output.png">
+
 Volcano plot:
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output2.png">
+
 Barplot (when _Genomic Alteration II_ is selected):
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output3.png">
 
 ### Fisher Bar Plot
 **User instructions:** This function allows for users to generate a bar plot based on the result of a fisher test between two genomic alterations.
@@ -329,6 +351,8 @@ _Group_
 This allows you to select at least one (can be more than one) specific population to be included when running the tests.
 
 Below is an example plot generated by the function:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Fisher_output.png">
 
 ### Association Testing
 **User Instructions:**  Run a bivariable association or a multivariable association test.  
