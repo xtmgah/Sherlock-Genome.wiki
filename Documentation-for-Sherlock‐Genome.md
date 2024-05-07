@@ -361,6 +361,8 @@ There are several inputs for a user to select when setting up the association te
 _Select one or more datasets for association testing_
 Data from the selected study that the user can choose from to conduct association tests. This includes data from throughout the entire application, including sample and subject level data, survival data, and NGSpurity data, depending on what input project is selected initially.
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Association_input_dataset.png">
+
 **Bivariable Analysis**
 
 _Variable One_
@@ -395,11 +397,11 @@ Group the data by one variable for the analysis.
 
 Below are example inputs and outputs for a bivariable analysis:
 
-Data Input:
-
-Association Test Input:
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Bivariable_input.png">
 
 Plot Output:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Bivariable_output.png">
 
 **Multivariable Analysis**
 
@@ -410,6 +412,10 @@ _Group Variable_
 Group the data by one variable for the analysis.
 
 Below are example inputs and outputs for a multivariable analysis:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Multivariable_input.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Multivariable_output.png">
 
 ### Oncoplot
 **User instructions:** Generate an oncoplot using the different genomic alterations and/or source categories in the project selected.
@@ -433,10 +439,18 @@ Order the genomic alterations in the oncoplot by the order they were input. Othe
 
 Below is an example of an oncoplot generated using individual genomic alterations as input:
 
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Oncoplot_input.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Oncoplot_output.png">
+
 ### Genomic Features Wordcloud
 **User instructions:** Select one tumor barcode from the dropdown list. This generates two separate word clouds, one based on only driver events, and the other based on any other events. Alterations are colored based on the legend found at the bottom of the wordclouds.
 
 Below is an example wordcloud output plot using a TCGA sample as an example:
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Wordcloud_input.png">
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Wordcloud_output.png">
 
 ## Documentation
 
