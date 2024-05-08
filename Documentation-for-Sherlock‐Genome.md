@@ -254,20 +254,17 @@ Below is an example input and corresponding figure:
 
 **User instructions:** Conduct a survival analysis using the genomic alteration data available for the selected project. There are a few inputs the user needs to select to run the analysis:
 
-_Genomic Alteration_
-Select which single genomic alteration to run the analysis on.
-
-_Group_
-Select one group from the data to run the analysis on. Only one group can be selected.
-
-_Reference Group_
-Used in the analysis as a control for the survival comparison. For example, a 'No' reference means that patients whose mutation status was 'No' will be used as the reference. A 'Yes' reference means that patients whose mutation status was 'Yes' will be used as a reference.
+| Input  | Description | 
+| ------------- | ------------- | 
+| Genomic Alteration | Select single genomic alteration to run the analysis on. |
+| Group | Select one group from the data to run the analysis on. Only one group can be selected |
+|Reference Group | Used in the analysis as a control for the survival comparison. For example, a 'No' reference means that patients whose mutation status was 'No' will be used as the reference. A 'Yes' reference means that patients whose mutation status was 'Yes' will be used as a reference. |
 
 Below is an example survival analysis input, table and plot output for the genomic alteration, Gender|Overall Feature, using Female as the reference level.
 
 <img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Survival_input.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Survival_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Survival_output.png" height="500" width="500">
 
 ## Integrative Analysis
 
@@ -278,41 +275,20 @@ Below is an example survival analysis input, table and plot output for the genom
 
 The following are explanations of the inputs for running the enrichment analysis:
 
-_Genomic Alteration I_
-This is input for an individual fisher test to be conducted for the genomic alteration selected against all of the other genomic alterations in the dataset.
-
-_Sample List_
-Select specific samples to be included in the analysis. This must be a text file with tumor barcodes in one column.
-
-_Group_
-This allows you to select at least one (can be more than one) specific population to be included when running the tests.
-
-_Genomic Alteration II_
-The second variable that will be used in generating the fisher bar plot. 
-
-_Exclude Variable(s)_
-Select variables to remove from the enrichment analysis.
-
-_Exclude Source Categories_
-Select source categories (i.e. Mutation Driver, Epigenomic Driver) to be removed from the enrichment analysis.
-
-_Keep Variables_
-Select variables to be included in the enrichment analysis.
-
-_Keep Source Categories_
-Select source categories (i.e. Mutation Driver, Epigenomic Driver) to be kept in the enrichment analysis.
-
-_Minimum Frequency_
-The minimum frequency of enrichment for a given genomic alteration to be included in the Results table. The default value is 0.03.
-
-_Frequency Column Name_
-The specific frequency a user might be interested in. This can be an overall frequency, or specific to a population in the study. The default is Freq (includes all populations).
-
-_Type of test_
-The test can be a fisher test or a glm (generalized linear model).
-
-_FDR cutoff_
-The cutoff value for the False Discovery Rate (FDR). The default value is 0.1. This cutoff applies only to the volcano plot output.
+| Input  | Description | 
+| ------------- | ------------- | 
+| Genomic Alteration I | This is input for an individual fisher test to be conducted for the genomic alteration selected against all of the other genomic alterations in the dataset. |
+| Sample List | Select specific samples to be included in the analysis. This must be a text file with tumor barcodes in one column.|
+| Group | This allows you to select at least one (can be more than one) specific population to be included when running the tests.|
+| Genomic Alteration II | The second variable that will be used in generating the fisher bar plot.|
+| Exclude Variable(s) | Select variables to remove from the enrichment analysis.|
+| Exclude Source Categories | Select source categories (i.e. Mutation Driver, Epigenomic Driver) to be removed from the enrichment analysis.|
+| Keep Variables | Select variables to be included in the enrichment analysis. |
+| Keep Source Categories | Select source categories (i.e. Mutation Driver, Epigenomic Driver) to be kept in the enrichment analysis. |
+| Minimum Frequency | The minimum frequency of enrichment for a given genomic alteration to be included in the Results table. The default value is 0.03. |
+| Frequency Column Name | The specific frequency a user might be interested in. This can be an overall frequency, or specific to a population in the study. The default is Freq (includes all populations). |
+|Type of test | The test can be a fisher test or a glm (generalized linear model). |
+|FDR cutoff | The cutoff value for the False Discovery Rate (FDR). The default value is 0.1. This cutoff applies only to the volcano plot output. |
 
 Below are example inputs:
 
@@ -326,32 +302,27 @@ Results table:
 
 Volcano plot:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output2.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output2.png" width="700">
 
 Barplot (when _Genomic Alteration II_ is selected):
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output3.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Enrichment_output3.png" width="700">
 
 ### Fisher Bar Plot
 **User instructions:** This function allows for users to generate a bar plot based on the result of a fisher test between two genomic alterations.
 
 There are only a few options users must consider in order to run the test and generate the plot:
 
-_Genomic Alteration I_
-The first variable that will be used in generating the fisher bar plot.
-
-_Genomic Alteration II_
-The second variable that will be used in generating the fisher bar plot. 
-
-_Sample List_
-Select specific samples to be included in the analysis. This must be a text file with tumor barcodes in one column.
-
-_Group_
-This allows you to select at least one (can be more than one) specific population to be included when running the tests.
+| Input  | Description | 
+| ------------- | ------------- | 
+| Genomic Alteration I | The first variable that will be used in generating the fisher bar plot. |
+| Genomic Alteration II | The second variable that will be used in generating the fisher bar plot.|
+| Sample List | Select specific samples to be included in the analysis. This must be a text file with tumor barcodes in one column. |
+| Group | This allows you to select at least one (can be more than one) specific population to be included when running the tests. |
 
 Below is an example plot generated by the function:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Fisher_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Fisher_output.png" width="700">
 
 ### Association Testing
 **User Instructions:**  Run a bivariable association or a multivariable association test.  
