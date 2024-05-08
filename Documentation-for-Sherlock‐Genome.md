@@ -209,7 +209,7 @@ Below is an example plot generated using the following inputs:
 
 <img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_input.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_plot_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SV_plot_output.png" height="500" width="1000">
 
 ## Mutational Signatures
 
@@ -221,7 +221,7 @@ Below is an example input and figure:
 
 <img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mut_Sigs_input.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mut_Sigs_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Mut_Sigs_output.png" height="500" width="1000">
 
 ## Genomic Landscape
 
@@ -234,7 +234,7 @@ An example output figure is shown below.
 
 Additional information about the Signature Tools Lib package and its functions can be found on the [Signature Tools Lib GitHub page](https://github.com/Nik-Zainal-Group/signature.tools.lib). The paper, [A practical framework and online tool for mutational signature analyses show intertissue variation and driver dependencies](https://www.nature.com/articles/s43018-020-0027-5), also contains a lot of useful information regarding use of the package.
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Genomic_Landscape_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Genomic_Landscape_output.png" height="500" width="700">
 
 ## Clonal Evolution
 
