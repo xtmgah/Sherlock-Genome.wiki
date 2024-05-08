@@ -1,47 +1,4 @@
-Welcome to the Sherlock-Genome wiki!
-
 # Sherlock-Genome: A R Shiny App for Genomic Analysis and Visualization
-
-## Table of Contents
-1. Data Requirements
-2. Load Data
-3. Study Overview
-4. Manifest Information
-    - Sample Data
-        - View Sample Data
-        - Inspect Sample Data
-    - Subject Data
-        - View Subject Data
-        - Inspect Subject Data
-5.  NGSpurity
-    - View Data QC
-    - Inspect Data
-    - View Figures
-6. Mutations
-    - Mutation Summary
-    - TMB Comparison
-    - Lollipop Plot
-7. SCNA
-    - Inspect Data
-    - Clustering
-    - GISTIC Output
-8. SV
-    - ReConPlot
-9. Mutational Signatures
-10. Genomic Landscape
-    - View genomePlot
-11. Clonal Evolution
-12. Survival Analysis
-13. Integrative Analysis
-    - Enrichment Analysis
-    - Fisher Bar Plot
-    - Association Testing
-    - Oncoplot
-    - Genomic Features Wordcloud
-14. Documentation
-    - Data Requirement Info
-    - Projet Info
-    - Module Info
 
 ## App Module Overview
 | Module Category  | Applicable Modules | Purpose of Module |
@@ -56,6 +13,46 @@ Welcome to the Sherlock-Genome wiki!
 | | Genomic Landscape | Explore the genomic landscape of samples in a given project | 
 | | Clonal Evolution | Explore measures of mutation time in each sample | 
 | Functions related to different types of integrative analyses | Survival Analysis | Conduct a survival analysis using genomic alteration data | | | Integrative Analysis | Multiple options for analyses that take an integrative approach |
+
+## App Structure
+1. Load Data
+2. Study Overview
+3. Manifest Information
+    - Sample Data
+        - View Sample Data
+        - Inspect Sample Data
+    - Subject Data
+        - View Subject Data
+        - Inspect Subject Data
+4.  NGSpurity
+    - View Data QC
+    - Inspect Data
+    - View Figures
+5. Mutations
+    - Mutation Summary
+    - TMB Comparison
+    - Lollipop Plot
+6. SCNA
+    - Inspect Data
+    - Clustering
+    - GISTIC Output
+7. SV
+    - ReConPlot
+8. Mutational Signatures
+9. Genomic Landscape
+    - View genomePlot
+10. Clonal Evolution
+11. Survival Analysis
+12. Integrative Analysis
+    - Enrichment Analysis
+    - Fisher Bar Plot
+    - Association Testing
+    - Oncoplot
+    - Genomic Features Wordcloud
+13. Documentation
+    - Data Requirement Info
+    - Projet Info
+    - Module Info
 
 ## Data Requirements
 
