@@ -57,8 +57,6 @@ Welcome to the Sherlock-Genome wiki!
 | | Clonal Evolution | Explore measures of mutation time in each sample | 
 | Functions related to different types of integrative analyses | Survival Analysis | Conduct a survival analysis using genomic alteration data | | | Integrative Analysis | Multiple options for analyses that take an integrative approach |
 
-
-
 ## Data Requirements
 
 Data requirements Sherlock-Genome can be found  under the Documentation module and Data Requirement Info tab in the app. Here you will find example files and required column names for the different input files for each module. In addition, users can also refer to the [Data Requirements Excel spreadsheet](https://docs.google.com/spreadsheets/d/1XjoYzG1mQQiw0Dqm4shtXPPnJDAmLY4GPHsi1xuazKg/edit?usp=sharing) for additional detailed information regarding each file required for each module.
@@ -69,7 +67,7 @@ Data requirements Sherlock-Genome can be found  under the Documentation module a
 
 User data structure and file organization for upload:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Data_req_tree.png" height="1000" width="500">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Data_req_tree.png" height="700" width="300">
 
 ## Load Data
 **User instructions:** Below is the Load Data page. Steps in submitting a project to be uploaded into the app’s modules include selecting a project and the modules a user wishes to load. This depends on which modules are available for the selected project. 
@@ -104,7 +102,7 @@ Below is the study overview example for the Sherlock-_lung_ project TCGA samples
 
 Below is an example of a truncated sample level result from the input provided above for the Sherlock-_lung_ project TCGA samples:
 
-<img src = "https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_inspect_output.png">
+<img src = "https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Manifest_inspect_output.png" height="500" width="500">
 
 ## NGSpurity
 
@@ -125,7 +123,7 @@ Below is an example figure for the inputs specified:
 
 <img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/NGSpurity_View_Figures_output.png" height="500" width="500">
 
 ## Mutations
 
@@ -198,7 +196,7 @@ The plot output includes a heatmap of the clustering result, including the event
 
 Below is an example amplification plot output from GISTIC:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_output2.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/SCNA_GISTIC_output2.png" height="700" width="500">
 
 ## SV
 
