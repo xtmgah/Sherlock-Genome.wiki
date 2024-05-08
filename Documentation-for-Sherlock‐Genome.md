@@ -1,5 +1,7 @@
 # Sherlock-Genome: A R Shiny App for Genomic Analysis and Visualization
 
+Welcome to the Sherlock-Genome Wiki! Here you will find an in-depth documentation of the R Shiny app. The app modules and overall app structure can be found below. In addition, each module is described below, along with example inputs and outputs.
+
 ## App Module Overview
 | Module Category  | Applicable Modules | Purpose of Module |
 | ------------- | ------------- | ------------- |
