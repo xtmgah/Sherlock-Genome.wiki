@@ -246,7 +246,7 @@ Below is an example input and corresponding figure:
 
 <img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Clonal_evolution_input.png">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Clonal_Evolution_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Clonal_Evolution_output.png" height="500" width="1000">
 
 ## Survival Analysis
 
