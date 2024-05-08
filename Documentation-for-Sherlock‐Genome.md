@@ -335,39 +335,22 @@ Data from the selected study that the user can choose from to conduct associatio
 
 **Bivariable Analysis**
 
-_Variable One_
-The first variable to be used in the bivariable analysis.
-
-_Filter (>0)_
-Filter any values for the first variable selected that are not greater than 0.
-
-_Log2_
-Take the log2 of the first variable selected.
-
-_Collapse Level_
-Level of the first variable selected that you want to remain while all other levels of the variable are collapsed into ‘Other’.
-
-_Variable Two_
-The second variable to be used in the bivariable analysis.
-
-_Filter (>0)_
-Filter any values for the second variable selected that are not greater than 0.
-
-_Log2_
-Take the log2 of the second variable selected.
-
-_Collapse Level_
-Level of the second variable selected that you want to remain while all other levels of the variable are collapsed into ‘Other’. Only an option for categorical variables.
-
-_Test type_
-The type of association test the user chooses to run. Options include parametric, nonparametric, robust, bayes, fisher, or skit. Type options change depending on the data type of the input variables (continuous vs categorical). Default type is parametric.
-
-_Group Variable_
-Group the data by one variable for the analysis.
+| Input  | Description | 
+| ------------- | ------------- | 
+| Variable One | The first variable to be used in the bivariable analysis. |
+| Filter (>0) | Filter any values for the first variable selected that are not greater than 0.
+| Log2 | Take the log2 of the first variable selected. |
+| Collapse Level | Level of the first variable selected that you want to remain while all other levels of the variable are collapsed into ‘Other’. |
+| Variable Two | The second variable to be used in the bivariable analysis. |
+| Filter (>0) | Filter any values for the second variable selected that are not greater than 0.
+| Log2 | Take the log2 of the second variable selected.
+| Collapse Level| Level of the second variable selected that you want to remain while all other levels of the variable are collapsed into ‘Other’. Only an option for categorical variables.|
+| Test type | The type of association test the user chooses to run. Options include parametric, nonparametric, robust, bayes, fisher, or skit. Type options change depending on the data type of the input variables (continuous vs categorical). Default type is parametric.|
+| Group Variable | Group the data by one variable for the analysis.|
 
 Below are example inputs and outputs for a bivariable analysis:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Bivariable_input.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Bivariable_input.png" height="600" width="400">
 
 Plot Output:
 
