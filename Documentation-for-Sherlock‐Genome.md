@@ -335,6 +335,8 @@ Data from the selected study that the user can choose from to conduct associatio
 
 **Bivariable Analysis**
 
+The following table includes the inputs for bivariable analysis.
+
 | Input  | Description | 
 | ------------- | ------------- | 
 | Variable One | The first variable to be used in the bivariable analysis. |
@@ -354,41 +356,35 @@ Below are example inputs and outputs for a bivariable analysis:
 
 Plot Output:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Bivariable_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Bivariable_output.png" height="400" width="700">
 
 **Multivariable Analysis**
 
-_Regression Formula_
-Type of regression and regression model. Model type options include linear models (lm) or generalized linear model (glm).
+The following table includes the inputs for multivariable analysis.
 
-_Group Variable_
-Group the data by one variable for the analysis.
+| Input  | Description | 
+| ------------- | ------------- | 
+| Regression Formula | Type of regression and regression model. Model type options include linear models (lm) or generalized linear model (glm).|
+| Group Variable | Group the data by one variable for the analysis.|
 
 Below are example inputs and outputs for a multivariable analysis:
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Multivariable_input.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Multivariable_input.png" width="400">
 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Multivariable_output.png">
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Multivariable_output.png" width="1000">
 
 ### Oncoplot
 **User instructions:** Generate an oncoplot using the different genomic alterations and/or source categories in the project selected.
 
 There are several different options users have in deciding what inputs to use when setting up the oncoplot:
 
-_By genomic alteration_
-Select from a list of genomic alterations for generating the oncoplot.
-
-_By genomic alteration text input_
-Enter the genomic alterations to be used in generating the oncoplot by text input.
-
-_By source category_
-Select one or more source categories to be used in generating the oncoplot (i.e. Overall Feature, Mutation Driver, Epigenomic Driver)
-
-_By source category feature frequency_
-Select one or more source categories to be used in generating the oncoplot (i.e. Overall Feature, Mutation Driver, Epigenomic Driver) based on feature frequency. 
-
-_Order by Input- For inputs by genomic alteration only_
-Order the genomic alterations in the oncoplot by the order they were input. Otherwise, they will be ordered by the percentage of samples that have the data for the input variables.
+| Input  | Description | 
+| ------------- | ------------- | 
+| By genomic alteration | Select from a list of genomic alterations for generating the oncoplot.|
+| By genomic alteration text input | Enter the genomic alterations to be used in generating the oncoplot by text input.|
+| By source category | Select one or more source categories to be used in generating the oncoplot (i.e. Overall Feature, Mutation Driver, Epigenomic Driver)|
+| By source category feature frequency | Select one or more source categories to be used in generating the oncoplot (i.e. Overall Feature, Mutation Driver, Epigenomic Driver) based on feature frequency. |
+| Order by Input- For inputs by genomic alteration only|Order the genomic alterations in the oncoplot by the order they were input. Otherwise, they will be ordered by the percentage of samples that have the data for the input variables.|
 
 Below is an example of an oncoplot generated using individual genomic alterations as input:
 
