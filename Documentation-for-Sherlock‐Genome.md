@@ -2,6 +2,11 @@
 
 Welcome to the Sherlock-Genome Wiki! Here you will find an in-depth documentation of the R Shiny app. The app modules and overall app structure can be found below. In addition, each module is described, along with example inputs and outputs.
 
+## App Overview
+Below is a visual of the different modules and functions available in Sherlock-Genome: 
+
+<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/Sherlock-Genome_main_figure.png">
+
 ## App Module Overview
 | Module Category  | Applicable Modules | Purpose of Module |
 | ------------- | ------------- | ------------- |
@@ -15,9 +20,6 @@ Welcome to the Sherlock-Genome Wiki! Here you will find an in-depth documentatio
 | | Genomic Landscape | Explore the genomic landscape of samples in a given project | 
 | | Clonal Evolution | Explore measures of mutation time in each sample | 
 | Functions related to different types of integrative analyses | Survival Analysis | Conduct a survival analysis using genomic alteration data | | | Integrative Analysis | Multiple options for analyses that take an integrative approach |
-
-Below is a visual of the different modules and functions available in Sherlock-Genome: 
-<img src="https://github.com/xtmgah/Sherlock-Genome/blob/master/Documentation_screenshots/main_figure.pdf" height="700" width="300">
 
 ## App Structure
 1. Load Data
